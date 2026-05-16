@@ -1,0 +1,23 @@
+/**
+ * 内置插件初始化
+ *
+ * 初始化随CLI一起提供并在
+ * /plugin UI中出现供用户启用/禁用的内置插件。
+ *
+ * 并非所有捆绑功能都应该是内置插件 — 此功能用于
+ * 用户应该能够明确启用/禁用的功能。对于
+ * 具有复杂设置或自动启用逻辑的功能（例如
+ * claude-in-chrome），请改用src/skills/bundled/。
+ *
+ * 添加新的内置插件：
+ * 1. 从'../builtinPlugins.js'导入registerBuiltinPlugin
+ * 2. 在此处使用插件定义调用registerBuiltinPlugin()
+ */
+
+/**
+ * 初始化内置插件。在CLI启动期间调用。
+ */
+export function initBuiltinPlugins(): void {
+  // No built-in plugins registered yet — this is the scaffolding for
+  // migrating bundled skills that should be user-toggleable.
+}
